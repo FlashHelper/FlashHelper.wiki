@@ -17,7 +17,7 @@
 
 ### Product Definition
 - [Business Canvas](https://github.com/FlashHelper/FlashHelper/wiki/Business-Canvas)
-- [Impact–Effort Matrix](https://github.com/FlashHelper/FlashHelper/wiki/Impact-Effort-Matrix)
+- [Impact–Effort Matrix](https://github.com/FlashHelper/FlashHelper/wiki/Impact%E2%80%93Effort-Matrix)
 - [MVP Scope](https://github.com/FlashHelper/FlashHelper/wiki/MVP-Scope)
 - [User Stories](https://github.com/FlashHelper/FlashHelper/wiki/User-Stories)
 - [Critical User Flows](https://github.com/FlashHelper/FlashHelper/wiki/Critical-User-Flows)
