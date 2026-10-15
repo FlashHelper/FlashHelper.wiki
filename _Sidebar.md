@@ -2,7 +2,7 @@
 
 **Project Documentation**
 
-- [[Home](https://github.com/FlashHelper/FlashHelper/wiki)](Home)
+- [Home](https://github.com/FlashHelper/FlashHelper/wiki)
 
 ### Product Discovery
 - [[Project Direction]()](Project-Direction)
