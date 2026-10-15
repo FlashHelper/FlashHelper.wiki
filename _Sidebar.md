@@ -11,7 +11,7 @@
 - [Evidence Plan](https://github.com/FlashHelper/FlashHelper/wiki/Evidence-Plan)
 
 ### Research & Validation
-- [User / Market Research](https://github.com/FlashHelper/FlashHelper/wiki/User-Market-Research)
+- [User / Market Research](https://github.com/FlashHelper/FlashHelper/wiki/User-and-Market-Research)
 - [Existing Solutions & Alternatives](https://github.com/FlashHelper/FlashHelper/wiki/Existing-Solutions-&-Alternatives)
 - [Evidence Evaluation & Product Decisions](https://github.com/FlashHelper/FlashHelper/wiki/Evidence-Evaluation-&-Product-Decisions)
 
