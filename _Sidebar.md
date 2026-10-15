@@ -12,7 +12,7 @@
 
 ### Research & Validation
 - [User / Market Research](https://github.com/FlashHelper/FlashHelper/wiki/User-Market-Research)
-- [Existing Solutions & Alternatives](https://github.com/FlashHelper/FlashHelper/wiki/Existing-Solutions-Alternatives)
+- [Existing Solutions & Alternatives](https://github.com/FlashHelper/FlashHelper/wiki/Existing-Solutions-&-Alternatives)
 - [Evidence Evaluation & Product Decisions](https://github.com/FlashHelper/FlashHelper/wiki/Evidence-Evaluation-&-Product-Decisions)
 
 ### Product Definition
