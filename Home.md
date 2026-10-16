@@ -45,10 +45,9 @@ The proposed solution and its features will be refined based on user research, e
 
 ## 5. Project Management
 
-- **GitHub Organization:** [Insert Organization URL]
-- **Repository:** [Insert Repository URL]
+- **GitHub Organization:** https://github.com/FlashHelper
+- **Repository:** https://github.com/FlashHelper/FlashHelper
 - **GitHub Project Board:** [Insert Project Board URL]
-- **Research Evidence:** [Insert survey, interview, and research links]
 
 ## 6. Team
 
