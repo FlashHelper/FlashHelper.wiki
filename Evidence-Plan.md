@@ -103,9 +103,9 @@ The results would remain inconclusive if:
 - The research measures hypothetical interest but does not establish actual past behavior or difficulties.
 
 
-## 10. Research Records
+## 9. Research Records
 
 The following information will be added as the research progresses:
 
-- Survey questionnaire: [https://forms.gle/KXhsQtEg3qFTashc8]
+- Survey questionnaire: https://forms.gle/KXhsQtEg3qFTashc8
 - Survey results and analysis: [Insert link]
