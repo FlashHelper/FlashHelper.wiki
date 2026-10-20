@@ -12,3 +12,16 @@
 
 
 Evidence link: https://docs.google.com/spreadsheets/d/1s31mt8eaylIUvWif1x7fK3BUQOYJd7__apZIm6VNgMY/edit?usp=sharing
+
+**Help HCMUT students find and coordinate peer assistance for everyday campus tasks through a simple, privacy-conscious, student-focused platform.**
+
+The initial product direction should prioritize:
+
+- A clear workflow for creating and browsing help requests.
+- Student identity verification or another credible way to establish community membership.
+- Basic task information, including location, expected effort, and relevant requirements.
+- A way for helpers to indicate interest and for requesters to coordinate with them.
+- User-controlled communication and location sharing.
+- Basic safeguards against inappropriate behavior and misuse.
+
+These are proposed priorities, not a claim that every capability has already been implemented or validated.
