@@ -1,94 +1,90 @@
+# Impact–Effort Matrix
+
 ## 1. Objective
 
-The Impact–Effort Matrix is used to prioritize FlashHelper's proposed features and define the scope of the Minimum Viable Product (MVP) for the design and implementation stages.
+The Impact–Effort Matrix helps the team prioritize FlashHelper's proposed features based on their expected contribution to the product's core value and the effort required to design, implement, and test them.
 
-The MVP should be the smallest product that provides a complete user flow and can deliver and test the core value of FlashHelper: connecting HCMUT students who need assistance with nearby students who are able and willing to help.
+The matrix supports feature prioritization but does not determine the MVP scope mechanically. The team also considers feature dependencies, the need to deliver a complete user experience, implementation feasibility, and unresolved assumptions about user needs.
 
-The priorities in this matrix are preliminary assessments based on the product direction and Business Canvas. Actual user needs, difficulties with existing methods, and students' willingness to participate still need to be validated through user research.
+These assessments are preliminary and should be revisited as the team gathers user research and implementation feedback.
 
-## 2. Primary User Goal and Core Value Path
+## 2. Evaluation Criteria
 
-**Primary user goal:** Enable HCMUT students to submit help requests and connect with nearby students to receive in-person assistance on campus.
+**Impact** estimates how much a feature contributes to FlashHelper's core value: connecting HCMUT students who need in-person assistance with nearby students who are willing and able to help.
 
-**Core value path:**
+- **High:** Directly enables or completes the core assistance process.
+- **Medium:** Improves coordination, trust, participation, or the overall user experience but is not independently sufficient to deliver the core value.
+- **Low:** Provides limited immediate value for testing the core proposition or mainly supports future expansion.
 
-1. A student signs in to the application.
-2. A student who needs help creates a request and provides the relevant location or assistance area.
-3. The system displays the request to nearby students and sends notifications to relevant users.
-4. A student accepts the request.
-5. Both parties communicate within the application to agree on how and where the assistance will take place.
-6. The requester confirms that the assistance has been completed.
-7. The system updates reward points according to the defined rules.
+**Effort** estimates the relative complexity of design, implementation, integration, and testing.
 
-This flow covers both sides of the platform: students requesting help and students providing help. The point system remains within the MVP because it is part of the reciprocal assistance mechanism proposed in the Business Canvas.
+- **Low:** Can be implemented with limited functionality and few dependencies.
+- **Medium:** Requires several coordinated components or additional validation and testing.
+- **High:** Involves substantial implementation complexity, significant dependencies, or additional privacy and operational considerations.
+
+The ratings are relative estimates for this project, not measured development costs.
 
 ## 3. Impact–Effort Matrix
 
-Impact represents the expected contribution of a feature to FlashHelper's core value. Effort represents its relative complexity in terms of design, implementation, and testing.
-
 | Feature | Impact | Effort | Priority | Rationale |
 |---|---|---|---|---|
-| HCMUT student email sign-in | High | Medium | MVP | Restricts access to the HCMUT community and supports user identification. |
-| Create a help request | High | Low–Medium | MVP | Starts the core value flow by allowing students to describe their problems and submit requests. |
-| Identify the location or area where help is needed | High | Medium | MVP | Provides the basis for identifying nearby requests and potential helpers. |
-| View nearby help requests | High | Medium | MVP | Allows helpers to find suitable requests within a practical travel distance. |
-| Accept a help request | High | Low–Medium | MVP | Establishes a clear connection between the requester and a student willing to help. |
-| In-app communication | High | Medium–High | MVP | Allows both parties to communicate and agree on assistance details and location without switching to another communication channel. |
-| Push notifications for relevant nearby requests | High | Medium | MVP | Helps potential helpers discover new requests promptly and improves the chance of a connection. |
-| Update request status and confirm completion | High | Medium | MVP | Provides a clear way to close requests and serves as the basis for updating reward points. |
-| Basic reward point system | High | Medium | MVP | Supports the reciprocal assistance model by displaying point balances and updating points according to the product rules. |
-| Post-completion ratings | Medium | Low–Medium | Next priority | Collects feedback on assistance quality but is not essential to completing the core connection flow. |
-| Helper leaderboard | Medium | Medium | Not prioritized | Recognizes contributions and may encourage participation, but is not required to complete the core assistance flow. |
-| Continuous background GPS tracking | Low for the MVP | High | Excluded from MVP | Increases implementation complexity, battery consumption, and privacy risks. |
-| Expansion to other universities within VNU-HCM | Low for the initial MVP | High | Excluded from MVP | Increases the implementation and testing scope. The initial release focuses on the HCMUT community. |
-| Advanced social and gamification features | Low for the MVP | Medium–High | Excluded from MVP | There is not yet sufficient evidence that these features are necessary to test the product's core value. |
+| HCMUT student email sign-in | Medium | Medium | MVP | Helps restrict access to the intended university community and establish user identity. |
+| Create a help request | High | Low–Medium | MVP | Enables students to express a need and initiates the core assistance process. |
+| Specify the assistance location | High | Medium | MVP | Provides essential location information for finding potentially suitable helpers. |
+| Discover nearby help requests | High | Medium | MVP | Connects requests with students who may be able to provide assistance nearby. |
+| Accept a help request | High | Low–Medium | MVP | Establishes a clear commitment between a requester and a potential helper. |
+| In-app communication | High | High | MVP — simplified | Supports coordination between both parties. A basic implementation is sufficient; advanced messaging features are unnecessary initially. |
+| Push notifications | Medium–High | Medium | MVP — basic | Helps potential helpers discover requests promptly. Initial notifications can be limited to essential request events. |
+| Request status and completion confirmation | High | Medium | MVP | Tracks the assistance process and provides a clear completion event for updating reward points. |
+| Basic reward point system | Medium–High | Medium | MVP — basic | Supports reciprocal assistance. The initial implementation should focus on point balances and clearly defined earning and spending rules. |
+| Post-completion ratings | Medium | Low–Medium | Next priority | Provides feedback about assistance quality but is not essential to establishing the initial connection. |
+| Helper leaderboard | Low–Medium | Medium | Deferred | May encourage participation, but its effectiveness has not yet been validated and it is not required for the core assistance process. |
+| Continuous background GPS tracking | Low for the initial release | High | Excluded | Adds complexity, battery consumption, and privacy concerns beyond the needs of the initial product. |
+| Expansion to other universities | Low for the initial release | High | Excluded | Increases the target audience, operational scope, and testing requirements before the HCMUT use case is validated. |
+| Advanced social and gamification features | Low for the initial release | Medium–High | Excluded | Add implementation work without currently established evidence that they are necessary to test the core value proposition. |
 
-## 4. Rationale for Prioritization Decisions
+## 4. Prioritization Decisions
 
-### 4.1. Features Included in the MVP
+### 4.1. Core Features
 
-The team prioritizes the features required to complete a help request from beginning to end: creating a request, identifying the location, finding nearby helpers, accepting a request, communicating, confirming completion, and updating reward points.
+Features such as request creation, location specification, nearby request discovery, and request acceptance have high impact because they directly enable the connection between students who need help and students who can provide it.
 
-Sign-in helps identify users within the HCMUT community. Location information and nearby request listings support proximity-based connections. Push notifications help potential helpers discover new requests, while in-app communication allows both parties to communicate directly after connecting.
+Request status and completion confirmation are also essential because the interaction needs a clear outcome. Without them, the team would have difficulty determining whether assistance was completed or applying the reward point rules consistently.
 
-The basic point system remains in the MVP to represent FlashHelper's reciprocal assistance model. Its initial scope focuses on displaying point balances and updating points based on defined events. Rules for earning and spending points, request cancellations, and exceptional cases should be agreed upon before implementation.
+Although in-app communication has relatively high implementation effort, it remains a priority because both parties need a way to coordinate the assistance. Its scope should be limited to basic communication rather than advanced messaging functionality.
 
-### 4.2. Features Not Prioritized for the Initial MVP
+Push notifications and the basic reward point system are also retained, with limited initial functionality. Notifications support timely discovery, while reward points represent the reciprocal assistance model proposed for FlashHelper.
 
-Post-completion ratings can be implemented in a simple form if resources allow. A helper leaderboard can be considered after the core assistance flow and basic point system are working reliably.
+### 4.2. Features with Lower Initial Priority
 
-Continuous GPS tracking, expansion to multiple universities, and advanced gamification are excluded from the initial MVP. These features increase implementation effort but are not directly necessary to test whether FlashHelper can help students find suitable nearby assistance.
+Post-completion ratings and the helper leaderboard may improve trust, feedback, and motivation. However, they are not required to establish whether students can successfully find and provide assistance. They can be reconsidered after the core process has been tested.
 
-Excluding these features from the initial MVP does not mean they will never be developed. The team can reconsider them based on user research and feedback from product testing.
+Continuous background GPS tracking, expansion to other universities, and advanced social features are excluded from the initial release. The team should first evaluate location-based discovery using a simpler approach and validate the product within the HCMUT community.
 
-## 5. Assumptions and Risks to Monitor
+### 4.3. Why the Matrix Is Not Used Mechanically
 
-The current prioritization decisions depend on the following assumptions:
+A feature's priority cannot be determined by its impact and effort ratings alone.
 
-- HCMUT students experience in-person assistance needs on campus frequently enough to justify a dedicated application.
-- Existing methods, such as asking friends or posting in group chats, do not effectively address some of these situations.
-- Students are willing to accept requests from people they do not know.
-- There are enough potential helpers nearby for the connection to provide practical value.
-- Location sharing and communication with unfamiliar students can be implemented without unacceptable privacy, safety, or trust concerns.
-- The point system can encourage mutual assistance without creating incentives for abuse.
+Some features are necessary because other features depend on them. For example, completion confirmation supports the reward point system, while location information supports nearby request discovery. Similarly, in-app communication may require more effort than a simple feature, but removing it without providing a suitable alternative could leave the assistance process incomplete.
 
-The team should validate these assumptions through surveys and interviews about actual experiences, the methods students have used to seek help, and the specific difficulties they encountered. Hypothetical willingness to use FlashHelper is not sufficient on its own to establish actual demand.
+The team therefore considers the dependencies between features and whether the combined scope can deliver a coherent, testable user experience. The resulting MVP scope is documented separately in the [MVP Scope](https://github.com/FlashHelper/FlashHelper/wiki/MVP-Scope) page.
 
-## 6. MVP Evaluation Criteria
+## 5. Assumptions and Limitations
 
-After releasing a test version, the team can monitor the following metrics:
+The current ratings are based on the proposed product direction and anticipated implementation complexity. They are not yet supported by completed user research or measured development effort.
 
-- **Request acceptance rate:** Measures whether students seeking help can connect with potential helpers.
-- **Median time to acceptance:** Measures how quickly a request receives a response.
-- **Request completion rate:** Measures whether the assistance flow reaches its intended outcome.
-- **Positive rating rate:** Tracks experience quality if the rating feature is implemented.
-- **Percentage of users who both request and provide help:** Indicates participation in the reciprocal assistance model.
-- **Abnormal point-related activity:** Helps identify behavior that could undermine or abuse the point system.
+The team still needs to validate several assumptions:
 
-Specific quantitative targets should be defined once the team has initial data or a reasonable supporting basis. These metrics are proposed evaluation criteria, not established research findings.
+- HCMUT students experience in-person assistance needs frequently enough to justify a dedicated platform.
+- Existing methods do not adequately address all relevant situations.
+- Students are willing to request and provide assistance to people they do not know.
+- Enough potential helpers are available nearby for location-based discovery to be useful.
+- The proposed point system encourages reciprocal assistance without creating excessive complexity or opportunities for abuse.
 
-## 7. Conclusion
+User research may change the estimated impact of certain features. Implementation experience may also reveal that some features require more or less effort than initially expected.
 
-FlashHelper's MVP focuses on delivering a complete assistance flow: creating a request, finding nearby helpers, accepting the request, communicating in the application, receiving push notifications, confirming completion, and updating reward points.
+## 6. Review and Reassessment
 
-This initial scope is intended to test the product's core value within the HCMUT community. After collecting user research and real-world testing results, the team should reassess feature priorities based on the frequency of assistance needs, difficulties with existing methods, the availability of nearby helpers, and implementation feasibility.
+The team should revisit the matrix when new evidence becomes available, particularly after user interviews, survey analysis, technical prototyping, and initial MVP testing.
+
+Priority changes should be based on evidence about user needs, feature dependencies, implementation effort, and the ability to deliver the core assistance process. This keeps the matrix useful as a decision-making tool rather than a fixed list of feature rankings.
