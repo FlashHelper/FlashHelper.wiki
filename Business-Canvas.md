@@ -1,24 +1,14 @@
-# 3×3 Business Canvas
+## 2.8. Business Canvas
+| **Problem** | **Solution** | **Value** |
+|---|---|---|
+| Students frequently face **small, urgent, location-bound needs** on campus, such as borrowing a charger or calculator before an exam, forgetting their student ID, being unable to find a classroom, or having a broken-down motorbike. Today they post in Facebook/Zalo groups, which is slow: posts get buried, cannot be filtered by location, and most readers are not nearby enough to help. | A mobile app that lets students **create a help request (ticket) in a few taps**, with location captured automatically via GPS. The ticket is pushed to nearby students who have turned on "Available to help". One helper accepts, both sides chat to coordinate, then the requester confirms completion and leaves a rating. A **points system** governs usage: posting a ticket costs points, and completing a ticket earns points. A **weekly/monthly leaderboard** ranks the top helpers. | **For requesters:** get help within minutes instead of waiting an unknown amount of time. **For helpers:** earn points they can spend later when they need help themselves, and gain recognition on the leaderboard. The points mechanism turns helping into a **reciprocal exchange**: to receive help, one should also have helped others. **(Assumption: points and rankings are sufficient motivation.)** |
+| **Customer / User** | **Advantage** | **Metrics** |
+| A **two-sided platform**: requesters and helpers, with any student able to play both roles. **Scope:** HCMUT students on the university's **two campuses**, Campus 1 and Campus 2. Because the two campuses are far apart, matching is radius-based within each campus. Dormitories and other VNU-HCM universities are **future expansion directions** and are outside the current scope. | Compared with Facebook/Zalo groups, the app offers four differentiators: **location-based filtering**, **proactive notifications** to nearby students, **verified identity** through the university email, and a **points mechanism** that balances asking and helping, discouraging free-riding. The technical features are easy to copy. The real advantage is **community density within HCMUT's closed network**. **(Assumption)** | **Ticket acceptance rate**, **median time-to-accept**, completion rate, positive rating rate, D7 retention. Points-related metrics: **share of users who both post and accept tickets**, share of users with zero balance, number of accounts flagged for suspected point abuse. MVP targets **(Assumption)**: ≥60% of tickets accepted, median time-to-accept under 5 minutes. |
+| **Channels** | **Costs** | **Revenue** |
+| Reach users **where they already ask for help**: HCMUT student fanpages and groups, faculty/class groups, and student clubs. Word of mouth also matters, for example when a student who has been helped invites friends to install the app. | Backend (Firebase/Supabase free tier), push notifications (FCM, free), maps/geocoding (OpenStreetMap or a free tier), Google Play developer fee (USD 25, one-time), **time spent moderating reports and point abuse**, and the team's development effort. At MVP scale, monetary costs are close to zero. | **The MVP generates no revenue.** This is a deliberate choice, since sufficient user density must come first. Possible future directions **(Assumption, not validated)**: sponsorship from shops and services around the campuses, such as rewards for top leaderboard users. In-app points are **not convertible to money**. |
 
-Complete the **course-specific 3×3 Business Canvas**.
+### Relationships Among Canvas Elements
 
-Use the following structure:
-
-| Problem | Solution | Value |
-|---------|----------|-------|
-| Customer / User | Advantage | Metrics |
-| Channels | Costs | Revenue |
-
-The canvas should not be treated as nine unrelated boxes.
-
-Consider the relationships among the elements, especially:
-
-- **Problem → Customer/User → Channels**
-- **Solution → Advantage → Costs**
-- **Value → Metrics → Revenue**
-
-Your canvas should reflect the product direction **after considering the evidence collected by the team**.
-
-Important claims should be supported by evidence where possible.
-
-If an item is still uncertain, identify it as an assumption instead of presenting it as a confirmed fact.
+- **Problem → Customer/User → Channels:** The problem only exists where many students are physically close together, so the scope is limited to the two HCMUT campuses, where students concentrate during class hours. The channels are the HCMUT groups that students *already* use to ask for help, so the app pulls users away from the existing workaround toward the new solution.
+- **Solution → Advantage → Costs:** The advantage comes from location, verified identity, and the points mechanism. Costs are therefore concentrated on push notifications, location handling, and point-abuse control. Real-time location tracking is deliberately excluded because it is expensive and does not strengthen the core advantage.
+- **Value → Metrics → Revenue:** The value is "getting help quickly" and "reciprocal helping". The primary metrics are therefore time-to-accept and the share of users active in both roles, not download counts. Revenue is only considered once these metrics reach their thresholds.
