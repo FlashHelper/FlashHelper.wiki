@@ -1,5 +1,3 @@
-# MVP Scope
-
 ## 1. Primary User Goal
 
 Enable HCMUT students who need in-person assistance on campus to connect with nearby students who are willing and able to help.
