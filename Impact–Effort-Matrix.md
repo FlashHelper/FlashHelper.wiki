@@ -1,5 +1,3 @@
-# Impact–Effort Matrix
-
 ## 1. Objective
 
 The Impact–Effort Matrix helps the team prioritize FlashHelper's proposed features based on their expected contribution to the product's core value and the effort required to design, implement, and test them.
