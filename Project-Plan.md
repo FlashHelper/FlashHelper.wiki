@@ -6,7 +6,7 @@ The project is organized into three milestones, each representing a different st
 
 ## 2. Project Milestones
 
-### M1 — Code Is Cheap, Show Me Your Idea
+### M1 — CODE IS CHEAP, SHOW ME YOUR IDEA
 
 **Deadline:** October 20, 2026
 
@@ -31,7 +31,7 @@ The scope includes all topics documented in the project Wiki:
 - Project Foundation
 - Project Plan
 
-### M2 — Idea Is Cheap, Show Me Your Prototype
+### M2 — IDEA IS CHEAP, SHOW ME YOUR PROTOTYPE
 
 **Deadline:** November 25, 2026
 
