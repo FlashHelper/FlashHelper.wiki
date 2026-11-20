@@ -19,7 +19,7 @@ The MVP should support a complete assistance process:
 
 This path represents the minimum end-to-end experience needed to test whether FlashHelper can connect students who need help with students who are willing and able to provide it. Location sharing should remain task-specific, and accepting a request must be a voluntary decision by the potential helper.
 
-Detailed feature prioritization is documented in the [[Impact–Effort Matrix](https://github.com/FlashHelper/FlashHelper/wiki/Impact%E2%80%93Effort-Matrix)](https://github.com/FlashHelper/FlashHelper/wiki/Impact%E2%80%93Effort-Matrix) page. The detailed steps and interactions will be documented separately in the [[Critical User Flows](https://github.com/FlashHelper/FlashHelper/wiki/Critical-User-Flows)](https://github.com/FlashHelper/FlashHelper/wiki/Critical-User-Flows) page.
+Detailed feature prioritization is documented in the [Impact–Effort Matrix](https://github.com/FlashHelper/FlashHelper/wiki/Impact%E2%80%93Effort-Matrix) page. The detailed steps and interactions will be documented separately in the [Critical User Flows](https://github.com/FlashHelper/FlashHelper/wiki/Critical-User-Flows) page.
 
 ## 3. Minimum Required Features
 
