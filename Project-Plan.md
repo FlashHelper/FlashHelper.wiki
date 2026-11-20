@@ -33,11 +33,20 @@ The scope includes all topics documented in the project Wiki:
 
 ### M2 — Idea Is Cheap, Show Me Your Prototype
 
-**Deadline:** To be determined
+**Deadline:** November 25, 2026
 
-**Focus:** Prototyping
+**Focus:** Product Refinement & Prototyping
 
-This milestone focuses on turning the product idea into a prototype.
+The scope includes:
+
+* Reviewing and refining the problem statement, target users, and unique value proposition.
+* Updating MVP features, user stories, and critical user flows based on research findings.
+* Designing high-fidelity mobile UI screens for all core MVP features.
+* Establishing a consistent visual identity and mobile design system.
+* Creating reusable UI components, variants, and interaction states.
+* Building an interactive Figma prototype covering the main MVP user flows.
+* Designing relevant interface states, including loading, empty, success, error, validation, disabled, and permission-related states.
+* Ensuring consistency between the MVP scope, user flows, interface design, and prototype interactions.
 
 ### M3 — Prototype Is Cheap, Show Me Your User
 
@@ -51,6 +60,9 @@ This milestone focuses on evaluating the prototype with target users.
 
 Milestone deadlines, task assignments, and progress will be tracked through the GitHub Project Board.
 
-M1 has a fixed deadline of October 20, 2026. The deadlines and detailed plans for M2 and M3 will be defined later.
+M1 has a fixed deadline of October 20, 2026. 
+M2 has a fixed deadline of November 25, 2026.
+
+The deadlines and detailed plans for M3 will be defined later.
 
 The project plan will be updated as the project progresses and further details become available.
