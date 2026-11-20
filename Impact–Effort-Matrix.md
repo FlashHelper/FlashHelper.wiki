@@ -1,13 +1,12 @@
 ## 1. Objective
 
-The Impact–Effort Matrix helps the team prioritize FlashHelper's proposed features based on their expected contribution to the product's core value and the effort required to design, implement, and test them.
-The matrix supports feature prioritization but does not determine the MVP scope mechanically. The team also considers feature dependencies, the need to deliver a complete user experience, implementation feasibility, and unresolved assumptions about user needs.
-These assessments are preliminary and should be revisited as the team gathers user research and implementation feedback.
+The Impact–Effort Matrix helps the team prioritize FlashHelper's proposed features based on their expected contribution to the product's core value and the effort required to design, implement, and test them. The matrix supports feature prioritization but does not determine the MVP scope mechanically. The team also considers feature dependencies, the need to deliver a complete user experience, implementation feasibility, and evidence from user research. Initial survey findings have informed the reassessment of several feature priorities, while unresolved assumptions and implementation uncertainties remain subject to further validation.
 ## 2. Evaluation Criteria
 **Impact** estimates how much a feature contributes to FlashHelper's core value: connecting HCMUT students who need in-person assistance with nearby students who are willing and able to help.
 - **High:** Directly enables or completes the core assistance process.
 - **Medium:** Improves coordination, trust, participation, or the overall user experience but is not independently sufficient to deliver the core value.
 - **Low:** Provides limited immediate value for testing the core proposition or mainly supports future expansion.
+
 **Effort** estimates the relative complexity of design, implementation, integration, and testing.
 - **Low:** Can be implemented with limited functionality and few dependencies.
 - **Medium:** Requires several coordinated components or additional validation and testing.
@@ -24,7 +23,7 @@ The ratings are relative estimates for this project, not measured development co
 | In-app communication | High | High | MVP — simplified | Supports coordination between both parties. A basic implementation is sufficient; advanced messaging features are unnecessary initially. |
 | Push notifications | Medium–High | Medium | MVP — basic | Helps potential helpers discover requests promptly. Initial notifications can be limited to essential request events. |
 | Request status and completion confirmation | High | Medium | MVP | Tracks the assistance process and provides a clear completion event for updating reward points. |
-| Basic reward point system | Medium–High | Medium | MVP — basic | Supports reciprocal assistance. The initial implementation should focus on point balances and clearly defined earning and spending rules. |
+| Basic reward point system | Medium| Medium | MVP — basic | Supports reciprocal assistance. The initial implementation should focus on point balances and clearly defined earning and spending rules. |
 | Post-completion ratings | Medium | Low–Medium | Next priority | Provides feedback about assistance quality but is not essential to establishing the initial connection. |
 | Helper leaderboard | Low–Medium | Medium | Deferred | May encourage participation, but its effectiveness has not yet been validated and it is not required for the core assistance process. |
 | Continuous background GPS tracking | Low for the initial release | High | Excluded | Adds complexity, battery consumption, and privacy concerns beyond the needs of the initial product. |
@@ -43,15 +42,22 @@ Continuous background GPS tracking, expansion to other universities, and advance
 A feature's priority cannot be determined by its impact and effort ratings alone.
 Some features are necessary because other features depend on them. For example, completion confirmation supports the reward point system, while location information supports nearby request discovery. Similarly, in-app communication may require more effort than a simple feature, but removing it without providing a suitable alternative could leave the assistance process incomplete.
 The team therefore considers the dependencies between features and whether the combined scope can deliver a coherent, testable user experience. The resulting MVP scope is documented separately in the [MVP Scope](https://github.com/FlashHelper/FlashHelper/wiki/MVP-Scope) page.
+
 ## 5. Assumptions and Limitations
-The current ratings are based on the proposed product direction and anticipated implementation complexity. They are not yet supported by completed user research or measured development effort.
-The team still needs to validate several assumptions:
-- HCMUT students experience in-person assistance needs frequently enough to justify a dedicated platform.
-- Existing methods do not adequately address all relevant situations.
-- Students are willing to request and provide assistance to people they do not know.
-- Enough potential helpers are available nearby for location-based discovery to be useful.
-- The proposed point system encourages reciprocal assistance without creating excessive complexity or opportunities for abuse.
-User research may change the estimated impact of certain features. Implementation experience may also reveal that some features require more or less effort than initially expected.
+
+The current ratings combine initial user research findings with the team's estimates of implementation complexity. Survey results from 20 respondents have provided preliminary evidence about assistance needs, student verification, privacy preferences, location sharing, and interest in the proposed product.
+
+However, these findings do not establish actual feature adoption or validate every implementation decision. The matrix therefore remains subject to several uncertainties:
+
+- The frequency and specific scenarios of students' in-person assistance needs have not been fully established.
+- Students' willingness to request and provide assistance to people they do not know requires further validation.
+- The usefulness of location-based discovery must be balanced against students' preference for conditional location sharing.
+- The proposed verification method has not yet been validated as the preferred approach.
+- The effectiveness of reward points in encouraging reciprocal assistance remains uncertain.
+- Actual implementation effort may differ from the team's initial estimates.
+
+The team should distinguish between features supported by initial user research, features retained because they are necessary for a complete assistance workflow, and features included as product design hypotheses that require further validation.
 ## 6. Review and Reassessment
-The team should revisit the matrix when new evidence becomes available, particularly after user interviews, survey analysis, technical prototyping, and initial MVP testing.
+The team should revisit the matrix when additional evidence becomes available, particularly after follow-up interviews, usability testing of the interactive prototype, technical prototyping, and initial MVP testing.
+
 Priority changes should be based on evidence about user needs, feature dependencies, implementation effort, and the ability to deliver the core assistance process. This keeps the matrix useful as a decision-making tool rather than a fixed list of feature rankings.
