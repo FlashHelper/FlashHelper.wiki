@@ -1,4 +1,4 @@
-## 1. Request Assistance
+## Request Assistance
 
 This flow describes how a student creates a help request and connects with a student who can provide assistance.
 
@@ -17,7 +17,7 @@ flowchart TD
     I --> J([Assistance arranged])
 ```
 
-## 2. Provide Assistance and Earn Points
+## Provide Assistance and Earn Points
 
 This flow describes how a student accepts a help request, provides assistance, and earns reward points.
 
