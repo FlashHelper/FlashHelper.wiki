@@ -47,7 +47,7 @@ The proposed solution and its features will be refined based on user research, e
 
 - **GitHub Organization:** https://github.com/FlashHelper
 - **Repository:** https://github.com/FlashHelper/FlashHelper
-- **GitHub Project Board:** [Insert Project Board URL]
+- **GitHub Project Board:** https://github.com/orgs/FlashHelper/projects/1
 
 ## 6. Team
 
@@ -58,15 +58,16 @@ The proposed solution and its features will be refined based on user research, e
 **Institution:** Ho Chi Minh City University of Technology (HCMUT)
 
 **Team Members:**
-- [Member 1]
-- [Member 2]
-- [Member 3]
-- [Add remaining members]
+- Cao Vũ Hoàng Long
+- Nguyễn Hoàng Long
+- Trần Phương Đỉnh
+- Trương Hoàng Thông
+- Nguyễn Long Toàn
 
-## 7. Current Status
+## 7. Current Phase
 
-**Project phase:** Product Discovery & Foundation
+**Project phase:** Product Refinement & Prototyping
 
-The team is investigating the target users' needs, evaluating critical assumptions, and defining the product direction and MVP scope.
+The team is refining the product direction and MVP scope, updating core user flows, and developing high-fidelity mobile UI/UX designs and an interactive prototype based on the findings and decisions from the Product Discovery phase.
 
 *This page serves as the entry point to the project's documentation and will be updated as the project evolves.*
