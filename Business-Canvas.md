@@ -1,4 +1,3 @@
-## 2.8. Business Canvas
 
 | | **PROBLEM** | **SOLUTION** | **VALUE** |
 |---|---|---|---|
