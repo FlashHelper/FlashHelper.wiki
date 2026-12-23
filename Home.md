@@ -66,8 +66,6 @@ The proposed solution and its features will be refined based on user research, e
 
 ## 7. Current Phase
 
-**Project phase:** Product Refinement & Prototyping
-
-The team is refining the product direction and MVP scope, updating core user flows, and developing high-fidelity mobile UI/UX designs and an interactive prototype based on the findings and decisions from the Product Discovery phase.
+**Project phase:** Done
 
 *This page serves as the entry point to the project's documentation and will be updated as the project evolves.*
