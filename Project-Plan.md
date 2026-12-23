@@ -50,11 +50,23 @@ The scope includes:
 
 ### M3 — Prototype Is Cheap, Show Me Your User
 
-**Deadline:** To be determined
+**Deadline:** December 25, 2026
 
 **Focus:** User Validation
 
-This milestone focuses on evaluating the prototype with target users.
+This milestone focuses on delivering a working, distributed MVP, validating it with real target users outside the development team, collecting usage and reliability evidence, and improving the product based on findings.
+
+The scope includes:
+
+* Implementing the complete mobile application (Expo / React Native) and backend services (Go / Gin / PostgreSQL) aligned with the final MVP scope and API contract.
+* Setting up automated CI/CD workflows, backend production deployment, and standalone Android APK builds via EAS Build.
+* Integrating application monitoring and analytics (Sentry and PostHog) with privacy-preserving, PII-free telemetry.
+* Updating the product landing page (with installation instructions, download link, privacy policy, account deletion, and support pages) and preparing an A0-sized product showcase poster (PDF).
+* Distributing the released application (`v1.0.0` APK) and performing installation and end-to-end functional testing on physical devices.
+* Conducting usability testing and collecting feedback from at least five participants outside the development team performing representative core tasks.
+* Analyzing user feedback and monitoring metrics (usability, task completion, reliability, and drop-off points) to evaluate the product and identify limitations.
+* Implementing and verifying improvements based on evaluation findings, and tracking remaining issues for future releases.
+* Submitting the final report, evaluation evidence, and transparent AI usage documentation (`AI_ASSISTANCE.md`).
 
 ## 3. Project Tracking
 
@@ -62,7 +74,4 @@ Milestone deadlines, task assignments, and progress will be tracked through the 
 
 M1 has a fixed deadline of October 20, 2026. 
 M2 has a fixed deadline of November 25, 2026.
-
-The deadlines and detailed plans for M3 will be defined later.
-
-The project plan will be updated as the project progresses and further details become available.
+M3 has a fixed deadline of December 25, 2026
